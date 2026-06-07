@@ -1,0 +1,39 @@
+========================================================
+  Website Downloader — Download Report
+  https://websitedownloader.io
+========================================================
+
+Status:         Paused (page limit reached)
+Started at:     2026-06-07 09:14:34 UTC
+Paused at:      2026-06-07 09:18:01 UTC
+Download ID:    01KTGNS9VJ59VZ64DSY70Z056D
+
+--- Source ---
+URL:            https://www.yummyproductslb.com
+Resolved URL:   https://www.yummyproductslb.com/
+
+--- Settings ---
+Mode:           Full site (auto)
+URL rewriting:  Relative (works offline)
+Max pages:      1
+Max depth:      2
+
+--- Results ---
+HTML pages:     1 of ~322 estimated
+Total files:    325
+Duration:       3m 28s
+
+--- JavaScript Rendering ---
+Rendered pages: 0
+Static pages:   22
+
+========================================================
+  Download paused — upgrade to get all your pages
+--------------------------------------------------------
+  You hit the page limit for your current plan.
+  Upgrade and resume this download to grab the rest:
+  https://websitedownloader.io/upgrade
+
+  - Pro:       up to 200 pages per download, 1-hour timeout
+  - Unlimited: unlimited pages, unlimited depth, 24-hour timeout
+========================================================
